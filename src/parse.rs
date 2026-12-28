@@ -453,8 +453,9 @@ fn bitget(lists: &[Value], tiers: &[Value]) -> Result<Vec<Market>, Error> {
     Ok(out)
 }
 
-/// A step starts at `lowerBound` and ends where the next one starts; the last has no end. A pair
-/// whose table is not in the answer has one step with its own maximum.
+/// A step starts at `lowerBound` and ends where the next one starts; the last has no end. Tables
+/// numbered by a leverage are not in the answer: they are one step with that leverage. A table that
+/// is missing or cannot be read gives no steps, never a step without an end.
 fn hyperliquid(lists: &[Value]) -> Result<Vec<Market>, Error> {
     let mut out = Vec::new();
     for page in lists {
@@ -472,14 +473,19 @@ fn hyperliquid(lists: &[Value]) -> Result<Vec<Market>, Error> {
                 continue;
             };
             let step = |(i, t): (usize, &Value)| {
-                let up_to = list.get(i + 1).and_then(|next| num(next, "lowerBound"));
-                num(t, "maxLeverage").map(|max| Tier {
+                let max = num(t, "maxLeverage")?;
+                let up_to = match list.get(i + 1) {
+                    Some(next) => Some(num(next, "lowerBound").filter(|b| *b > 0.0)?),
+                    None => None,
+                };
+                Some(Tier {
                     up_to,
                     max_leverage: max,
                     maintenance_rate: half_margin(max),
                 })
             };
-            tables.insert(id, list.iter().enumerate().filter_map(step).collect());
+            let tiers: Option<Vec<Tier>> = list.iter().enumerate().map(step).collect();
+            tables.insert(id, tiers.unwrap_or_default());
         }
         for m in rows(std::slice::from_ref(page), "/universe", "universe")? {
             if m.get("isDelisted")
@@ -489,18 +495,16 @@ fn hyperliquid(lists: &[Value]) -> Result<Vec<Market>, Error> {
                 continue;
             }
             let max = num(m, "maxLeverage");
-            let table = m
-                .get("marginTableId")
-                .and_then(Value::as_i64)
-                .and_then(|id| tables.get(&id));
-            let own = |max: f64| {
-                vec![Tier {
+            let table = m.get("marginTableId").and_then(Value::as_i64);
+            let tiers = match (table, max) {
+                (Some(id), _) if tables.contains_key(&id) => tables[&id].clone(),
+                (Some(id), Some(max)) if id as f64 == max => vec![Tier {
                     up_to: None,
                     max_leverage: max,
                     maintenance_rate: half_margin(max),
-                }]
+                }],
+                _ => Vec::new(),
             };
-            let tiers = table.cloned().or(max.map(own)).unwrap_or_default();
             let id = text(m, "name");
             let names = Names {
                 symbol: unified(id, "USDC", "USDC", None),

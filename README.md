@@ -79,7 +79,7 @@ Checked on 2026-12-28:
 ## What the numbers mean
 
 - **Size** is the whole position together with the leverage, not your margin. 1,000 USDT of margin at 20x is a position of 20,000.
-- **Unit.** Most exchanges give limits as a value in the quote currency (`unit` is `quote`). OKX and MEXC count contracts, which are turned into coins (`base`). For those pass the price of the coin; without it you get an error, not a guess.
+- **Unit.** Most exchanges give limits as a value in the quote currency (`unit` is `quote`). OKX and MEXC count contracts. A contract of a USDT or USDC pair is an amount of coins, so its limits come in coins (`base`): pass the price of the coin, without it you get an error, not a guess. A contract of a pair settled in the coin itself (`BTC/USD:BTC`) is an amount of dollars and stays `quote`.
 - **Symbols** follow CCXT: `BTC/USDT:USDT`, dated `BTC/USDT:USDT-270326`.
 - **`maintenance_rate`** is the share of the position that must stay as margin, 0.02 is 2%. On Hyperliquid it is computed by its rule: half of the initial margin at the largest leverage of the step.
 - **No limit.** The last step of Hyperliquid has no upper end: `up_to` is empty and the largest position is infinity.

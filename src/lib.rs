@@ -178,11 +178,12 @@ impl Market {
         if self.tiers.is_empty() {
             return Err(Error::NoTiers);
         }
-        let size = positive(value)? / self.unit_value(price)?;
+        // The same product as in `max_position_at`, so its answer fits here to the last digit.
+        let (value, unit) = (positive(value)?, self.unit_value(price)?);
         Ok(self
             .tiers
             .iter()
-            .filter(|t| t.up_to.map_or(true, |limit| size <= limit))
+            .filter(|t| t.up_to.map_or(true, |limit| value <= limit * unit))
             .map(|t| t.max_leverage)
             .reduce(f64::max))
     }

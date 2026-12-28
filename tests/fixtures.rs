@@ -173,8 +173,27 @@ fn hyperliquid_last_step_has_no_end() {
     assert_eq!(btc.max_leverage_for(1e12, None), Ok(Some(20.0)));
     assert_eq!(btc.max_position_at(20.0, None), Ok(f64::INFINITY));
     assert_eq!(btc.tiers[0].maintenance_rate, Some(0.0125));
-    // No table for this pair: one step with its own maximum.
+    // Table 5 is not in the answer: it is one step of 5x.
     assert_eq!(find(&list, "ATOM/USDC:USDC").tiers.len(), 1);
+}
+
+#[test]
+fn hyperliquid_unreadable_table_is_not_unlimited() {
+    let answer = |bound: Value, table: i64| {
+        serde_json::json!({
+            "universe": [{ "name": "A", "maxLeverage": 40, "marginTableId": table }],
+            "marginTables": [[56, { "marginTiers": [
+                { "lowerBound": "0.0", "maxLeverage": 40 },
+                { "lowerBound": bound, "maxLeverage": 20 }
+            ] }]]
+        })
+    };
+    let read = |a: Value| markets(Exchange::Hyperliquid, &[a], &[]).unwrap().remove(0);
+    assert_eq!(read(answer("150.0".into(), 56)).tiers.len(), 2);
+    for broken in [answer(Value::Null, 56), answer("150.0".into(), 57)] {
+        let m = read(broken);
+        assert_eq!((m.max_leverage, m.tiers.len()), (40.0, 0));
+    }
 }
 
 #[test]
@@ -227,6 +246,27 @@ fn coins_need_a_price() {
         pepe.max_leverage_for(301_000.0, Some(0.00001)),
         Ok(Some(40.0))
     );
+}
+
+#[test]
+fn the_largest_position_fits_its_own_leverage() {
+    for name in ["okx", "mexc", "binance", "gate"] {
+        for m in load(name).iter().filter(|m| !m.tiers.is_empty()) {
+            for price in [0.000_003_071, 0.1, 0.7, 1.1, 3.3, 187.13, 96_123.7] {
+                for rung in m.ladder(Some(price)).unwrap() {
+                    let fits = m
+                        .max_leverage_for(rung.up_to.unwrap(), Some(price))
+                        .unwrap();
+                    assert_eq!(
+                        fits,
+                        Some(rung.max_leverage),
+                        "{name} {} at {price}",
+                        m.symbol
+                    );
+                }
+            }
+        }
+    }
 }
 
 #[test]
