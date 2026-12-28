@@ -1,0 +1,211 @@
+{
+ "exchange": "okx",
+ "lists": [
+  {
+   "code": "0",
+   "data": [
+    {
+     "instId": "PEPE-USDT-SWAP",
+     "instType": "SWAP",
+     "instFamily": "PEPE-USDT",
+     "settleCcy": "USDT",
+     "ctType": "linear",
+     "ctVal": "10000000",
+     "ctMult": "1",
+     "ctValCcy": "PEPE",
+     "lever": "50",
+     "state": "live",
+     "expTime": ""
+    },
+    {
+     "instId": "BTC-USD-SWAP",
+     "instType": "SWAP",
+     "instFamily": "BTC-USD",
+     "settleCcy": "BTC",
+     "ctType": "inverse",
+     "ctVal": "100",
+     "ctMult": "1",
+     "ctValCcy": "USD",
+     "lever": "100",
+     "state": "live",
+     "expTime": ""
+    }
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "code": "0",
+   "data": [
+    {
+     "baseMaxLoan": "",
+     "imr": "0.02",
+     "instFamily": "PEPE-USDT",
+     "instId": "",
+     "maxLever": "50",
+     "maxSz": "3000",
+     "minSz": "0",
+     "mmr": "0.0065",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "1",
+     "uly": "PEPE-USDT"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.025",
+     "instFamily": "PEPE-USDT",
+     "instId": "",
+     "maxLever": "40",
+     "maxSz": "6000",
+     "minSz": "3000.1",
+     "mmr": "0.01",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "2",
+     "uly": "PEPE-USDT"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.05",
+     "instFamily": "PEPE-USDT",
+     "instId": "",
+     "maxLever": "20",
+     "maxSz": "12000",
+     "minSz": "6000.1",
+     "mmr": "0.015",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "3",
+     "uly": "PEPE-USDT"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.055",
+     "instFamily": "PEPE-USDT",
+     "instId": "",
+     "maxLever": "18.18",
+     "maxSz": "24000",
+     "minSz": "12000.1",
+     "mmr": "0.02",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "4",
+     "uly": "PEPE-USDT"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.06",
+     "instFamily": "PEPE-USDT",
+     "instId": "",
+     "maxLever": "16.66",
+     "maxSz": "36000",
+     "minSz": "24000.1",
+     "mmr": "0.025",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "5",
+     "uly": "PEPE-USDT"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.065",
+     "instFamily": "PEPE-USDT",
+     "instId": "",
+     "maxLever": "15.38",
+     "maxSz": "48000",
+     "minSz": "36000.1",
+     "mmr": "0.03",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "6",
+     "uly": "PEPE-USDT"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.01",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "100",
+     "maxSz": "2000",
+     "minSz": "0",
+     "mmr": "0.004",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "1",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.015",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "66.66",
+     "maxSz": "5000",
+     "minSz": "2000.1",
+     "mmr": "0.005",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "2",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.02",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "50",
+     "maxSz": "20000",
+     "minSz": "5000.1",
+     "mmr": "0.0075",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "3",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.025",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "40",
+     "maxSz": "40000",
+     "minSz": "20000.1",
+     "mmr": "0.0125",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "4",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.03",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "33.33",
+     "maxSz": "60000",
+     "minSz": "40000.1",
+     "mmr": "0.0175",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "5",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.035",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "28.57",
+     "maxSz": "80000",
+     "minSz": "60000.1",
+     "mmr": "0.0225",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "6",
+     "uly": "BTC-USD"
+    }
+   ]
+  }
+ ]
+}

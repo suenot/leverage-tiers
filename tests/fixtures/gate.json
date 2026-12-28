@@ -1,0 +1,325 @@
+{
+ "exchange": "gate",
+ "lists": [
+  [
+   {
+    "name": "BEAMX_USDT",
+    "type": "direct",
+    "in_delisting": false,
+    "leverage_min": "1",
+    "leverage_max": "20",
+    "maintenance_rate": "0.04",
+    "risk_limit_base": "5000",
+    "risk_limit_max": "2500000",
+    "quanto_multiplier": "100"
+   },
+   {
+    "name": "龙虾_USDT",
+    "type": "direct",
+    "in_delisting": false,
+    "leverage_min": "1",
+    "leverage_max": "10",
+    "maintenance_rate": "0.08",
+    "risk_limit_base": "5000",
+    "risk_limit_max": "2500000",
+    "quanto_multiplier": "100"
+   },
+   {
+    "name": "币安人生_USDT",
+    "type": "direct",
+    "in_delisting": false,
+    "leverage_min": "1",
+    "leverage_max": "10",
+    "maintenance_rate": "0.08",
+    "risk_limit_base": "5000",
+    "risk_limit_max": "2500000",
+    "quanto_multiplier": "10"
+   }
+  ]
+ ],
+ "tiers": [
+  [
+   {
+    "maintenance_rate": "0.08",
+    "tier": 1,
+    "initial_rate": "0.1",
+    "leverage_max": "10",
+    "risk_limit": "5000",
+    "contract": "龙虾_USDT",
+    "deduction": "0"
+   },
+   {
+    "maintenance_rate": "0.09",
+    "tier": 2,
+    "initial_rate": "0.1111",
+    "leverage_max": "9",
+    "risk_limit": "10000",
+    "contract": "龙虾_USDT",
+    "deduction": "50"
+   },
+   {
+    "maintenance_rate": "0.1",
+    "tier": 3,
+    "initial_rate": "0.125",
+    "leverage_max": "8",
+    "risk_limit": "20000",
+    "contract": "龙虾_USDT",
+    "deduction": "150"
+   },
+   {
+    "maintenance_rate": "0.12",
+    "tier": 4,
+    "initial_rate": "0.1427",
+    "leverage_max": "7",
+    "risk_limit": "30000",
+    "contract": "龙虾_USDT",
+    "deduction": "550"
+   },
+   {
+    "maintenance_rate": "0.14",
+    "tier": 5,
+    "initial_rate": "0.1666",
+    "leverage_max": "6",
+    "risk_limit": "50000",
+    "contract": "龙虾_USDT",
+    "deduction": "1150"
+   },
+   {
+    "maintenance_rate": "0.17",
+    "tier": 6,
+    "initial_rate": "0.2",
+    "leverage_max": "5",
+    "risk_limit": "70000",
+    "contract": "龙虾_USDT",
+    "deduction": "2650"
+   },
+   {
+    "maintenance_rate": "0.22",
+    "tier": 7,
+    "initial_rate": "0.25",
+    "leverage_max": "4",
+    "risk_limit": "100000",
+    "contract": "龙虾_USDT",
+    "deduction": "6150"
+   },
+   {
+    "maintenance_rate": "0.3",
+    "tier": 8,
+    "initial_rate": "0.333",
+    "leverage_max": "3",
+    "risk_limit": "200000",
+    "contract": "龙虾_USDT",
+    "deduction": "14150"
+   },
+   {
+    "maintenance_rate": "0.45",
+    "tier": 9,
+    "initial_rate": "0.5",
+    "leverage_max": "2",
+    "risk_limit": "300000",
+    "contract": "龙虾_USDT",
+    "deduction": "44150"
+   },
+   {
+    "maintenance_rate": "0.5",
+    "tier": 10,
+    "initial_rate": "0.555",
+    "leverage_max": "1.8",
+    "risk_limit": "500000",
+    "contract": "龙虾_USDT",
+    "deduction": "59150"
+   },
+   {
+    "maintenance_rate": "0.6",
+    "tier": 11,
+    "initial_rate": "0.666",
+    "leverage_max": "1.5",
+    "risk_limit": "700000",
+    "contract": "龙虾_USDT",
+    "deduction": "109150"
+   },
+   {
+    "maintenance_rate": "0.7",
+    "tier": 12,
+    "initial_rate": "0.75",
+    "leverage_max": "1.33",
+    "risk_limit": "1000000",
+    "contract": "龙虾_USDT",
+    "deduction": "179150"
+   },
+   {
+    "maintenance_rate": "0.78",
+    "tier": 13,
+    "initial_rate": "0.83",
+    "leverage_max": "1.2",
+    "risk_limit": "1500000",
+    "contract": "龙虾_USDT",
+    "deduction": "259150"
+   },
+   {
+    "maintenance_rate": "0.9",
+    "tier": 14,
+    "initial_rate": "0.95",
+    "leverage_max": "1.05",
+    "risk_limit": "2500000",
+    "contract": "龙虾_USDT",
+    "deduction": "439150"
+   }
+  ],
+  [
+   {
+    "maintenance_rate": "0.04",
+    "tier": 1,
+    "initial_rate": "0.05",
+    "leverage_max": "20",
+    "risk_limit": "5000",
+    "contract": "BEAMX_USDT",
+    "deduction": "0"
+   },
+   {
+    "maintenance_rate": "0.05",
+    "tier": 2,
+    "initial_rate": "0.06666",
+    "leverage_max": "15",
+    "risk_limit": "7000",
+    "contract": "BEAMX_USDT",
+    "deduction": "50"
+   },
+   {
+    "maintenance_rate": "0.065",
+    "tier": 3,
+    "initial_rate": "0.0833",
+    "leverage_max": "12",
+    "risk_limit": "10000",
+    "contract": "BEAMX_USDT",
+    "deduction": "155"
+   },
+   {
+    "maintenance_rate": "0.08",
+    "tier": 4,
+    "initial_rate": "0.1",
+    "leverage_max": "10",
+    "risk_limit": "15000",
+    "contract": "BEAMX_USDT",
+    "deduction": "305"
+   },
+   {
+    "maintenance_rate": "0.09",
+    "tier": 5,
+    "initial_rate": "0.1111",
+    "leverage_max": "9",
+    "risk_limit": "20000",
+    "contract": "BEAMX_USDT",
+    "deduction": "455"
+   },
+   {
+    "maintenance_rate": "0.1",
+    "tier": 6,
+    "initial_rate": "0.125",
+    "leverage_max": "8",
+    "risk_limit": "30000",
+    "contract": "BEAMX_USDT",
+    "deduction": "655"
+   },
+   {
+    "maintenance_rate": "0.12",
+    "tier": 7,
+    "initial_rate": "0.1427",
+    "leverage_max": "7",
+    "risk_limit": "50000",
+    "contract": "BEAMX_USDT",
+    "deduction": "1255"
+   },
+   {
+    "maintenance_rate": "0.14",
+    "tier": 8,
+    "initial_rate": "0.1666",
+    "leverage_max": "6",
+    "risk_limit": "70000",
+    "contract": "BEAMX_USDT",
+    "deduction": "2255"
+   },
+   {
+    "maintenance_rate": "0.16",
+    "tier": 9,
+    "initial_rate": "0.2",
+    "leverage_max": "5",
+    "risk_limit": "100000",
+    "contract": "BEAMX_USDT",
+    "deduction": "3655"
+   },
+   {
+    "maintenance_rate": "0.2",
+    "tier": 10,
+    "initial_rate": "0.25",
+    "leverage_max": "4",
+    "risk_limit": "150000",
+    "contract": "BEAMX_USDT",
+    "deduction": "7655"
+   },
+   {
+    "maintenance_rate": "0.24",
+    "tier": 11,
+    "initial_rate": "0.2857",
+    "leverage_max": "3.5",
+    "risk_limit": "200000",
+    "contract": "BEAMX_USDT",
+    "deduction": "13655"
+   },
+   {
+    "maintenance_rate": "0.28",
+    "tier": 12,
+    "initial_rate": "0.333",
+    "leverage_max": "3",
+    "risk_limit": "300000",
+    "contract": "BEAMX_USDT",
+    "deduction": "21655"
+   },
+   {
+    "maintenance_rate": "0.35",
+    "tier": 13,
+    "initial_rate": "0.4",
+    "leverage_max": "2.5",
+    "risk_limit": "500000",
+    "contract": "BEAMX_USDT",
+    "deduction": "42655"
+   },
+   {
+    "maintenance_rate": "0.45",
+    "tier": 14,
+    "initial_rate": "0.5",
+    "leverage_max": "2",
+    "risk_limit": "700000",
+    "contract": "BEAMX_USDT",
+    "deduction": "92655"
+   },
+   {
+    "maintenance_rate": "0.6",
+    "tier": 15,
+    "initial_rate": "0.666",
+    "leverage_max": "1.5",
+    "risk_limit": "1000000",
+    "contract": "BEAMX_USDT",
+    "deduction": "197655"
+   },
+   {
+    "maintenance_rate": "0.78",
+    "tier": 16,
+    "initial_rate": "0.83",
+    "leverage_max": "1.2",
+    "risk_limit": "1500000",
+    "contract": "BEAMX_USDT",
+    "deduction": "377655"
+   },
+   {
+    "maintenance_rate": "0.9",
+    "tier": 17,
+    "initial_rate": "0.95",
+    "leverage_max": "1.05",
+    "risk_limit": "2500000",
+    "contract": "BEAMX_USDT",
+    "deduction": "557655"
+   }
+  ]
+ ]
+}
