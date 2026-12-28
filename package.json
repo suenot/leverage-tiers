@@ -1,0 +1,26 @@
+{
+  "name": "leverage-tiers",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Maximum leverage by position size: tiers of eight crypto exchanges in one form",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suenot/leverage-tiers.git"
+  },
+  "exports": {
+    ".": {
+      "types": "./js/index.d.ts",
+      "default": "./js/index.js"
+    },
+    "./leverage_tiers.wasm": "./js/leverage_tiers.wasm"
+  },
+  "types": "./js/index.d.ts",
+  "files": [
+    "js"
+  ],
+  "scripts": {
+    "build": "sh scripts/build.sh",
+    "test": "cargo test --workspace && bun test"
+  }
+}

@@ -1,0 +1,1003 @@
+{
+ "exchange": "bybit",
+ "lists": [
+  {
+   "retCode": 0,
+   "retMsg": "OK",
+   "result": {
+    "category": "linear",
+    "list": [
+     {
+      "symbol": "BEAMUSDT",
+      "contractType": "LinearPerpetual",
+      "status": "Trading",
+      "baseCoin": "BEAM",
+      "quoteCoin": "USDT",
+      "deliveryTime": "0",
+      "settleCoin": "USDT",
+      "leverageFilter": {
+       "minLeverage": "1",
+       "maxLeverage": "25.00",
+       "leverageStep": "0.01"
+      }
+     },
+     {
+      "symbol": "0GUSDT",
+      "contractType": "LinearPerpetual",
+      "status": "Trading",
+      "baseCoin": "0G",
+      "quoteCoin": "USDT",
+      "deliveryTime": "0",
+      "settleCoin": "USDT",
+      "leverageFilter": {
+       "minLeverage": "1",
+       "maxLeverage": "50.00",
+       "leverageStep": "0.01"
+      }
+     },
+     {
+      "symbol": "BTCUSDT-01JAN27",
+      "contractType": "LinearFutures",
+      "status": "Trading",
+      "baseCoin": "BTC",
+      "quoteCoin": "USDT",
+      "deliveryTime": "1798790400000",
+      "settleCoin": "USDT",
+      "leverageFilter": {
+       "minLeverage": "1",
+       "maxLeverage": "50.00",
+       "leverageStep": "0.01"
+      }
+     },
+     {
+      "symbol": "1000BONKPERP",
+      "contractType": "LinearPerpetual",
+      "status": "Trading",
+      "baseCoin": "1000BONK",
+      "quoteCoin": "USDC",
+      "deliveryTime": "0",
+      "settleCoin": "USDC",
+      "leverageFilter": {
+       "minLeverage": "1",
+       "maxLeverage": "75.00",
+       "leverageStep": "0.01"
+      }
+     }
+    ],
+    "nextPageCursor": ""
+   }
+  }
+ ],
+ "tiers": [
+  {
+   "retCode": 0,
+   "retMsg": "OK",
+   "result": {
+    "category": "linear",
+    "list": [
+     {
+      "id": 1,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "10000",
+      "maintenanceMargin": "0.015",
+      "initialMargin": "0.02",
+      "isLowestRisk": 1,
+      "maxLeverage": "50.00",
+      "mmDeduction": ""
+     },
+     {
+      "id": 2,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "25000",
+      "maintenanceMargin": "0.02",
+      "initialMargin": "0.04",
+      "isLowestRisk": 0,
+      "maxLeverage": "25.00",
+      "mmDeduction": "50"
+     },
+     {
+      "id": 3,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "30000",
+      "maintenanceMargin": "0.0208",
+      "initialMargin": "0.0417",
+      "isLowestRisk": 0,
+      "maxLeverage": "24.00",
+      "mmDeduction": "70"
+     },
+     {
+      "id": 4,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "35000",
+      "maintenanceMargin": "0.0217",
+      "initialMargin": "0.0435",
+      "isLowestRisk": 0,
+      "maxLeverage": "23.00",
+      "mmDeduction": "97"
+     },
+     {
+      "id": 5,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "40000",
+      "maintenanceMargin": "0.0227",
+      "initialMargin": "0.0455",
+      "isLowestRisk": 0,
+      "maxLeverage": "22.00",
+      "mmDeduction": "132"
+     },
+     {
+      "id": 6,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "45000",
+      "maintenanceMargin": "0.0238",
+      "initialMargin": "0.0476",
+      "isLowestRisk": 0,
+      "maxLeverage": "21.00",
+      "mmDeduction": "176"
+     },
+     {
+      "id": 7,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "50000",
+      "maintenanceMargin": "0.025",
+      "initialMargin": "0.05",
+      "isLowestRisk": 0,
+      "maxLeverage": "20.00",
+      "mmDeduction": "230"
+     },
+     {
+      "id": 8,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "60000",
+      "maintenanceMargin": "0.0263",
+      "initialMargin": "0.0526",
+      "isLowestRisk": 0,
+      "maxLeverage": "19.00",
+      "mmDeduction": "295"
+     },
+     {
+      "id": 9,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "70000",
+      "maintenanceMargin": "0.0278",
+      "initialMargin": "0.0556",
+      "isLowestRisk": 0,
+      "maxLeverage": "18.00",
+      "mmDeduction": "385"
+     },
+     {
+      "id": 10,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "80000",
+      "maintenanceMargin": "0.0294",
+      "initialMargin": "0.0588",
+      "isLowestRisk": 0,
+      "maxLeverage": "17.00",
+      "mmDeduction": "497"
+     },
+     {
+      "id": 11,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "90000",
+      "maintenanceMargin": "0.0313",
+      "initialMargin": "0.0625",
+      "isLowestRisk": 0,
+      "maxLeverage": "16.00",
+      "mmDeduction": "649"
+     },
+     {
+      "id": 12,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "100000",
+      "maintenanceMargin": "0.0333",
+      "initialMargin": "0.0667",
+      "isLowestRisk": 0,
+      "maxLeverage": "15.00",
+      "mmDeduction": "829"
+     },
+     {
+      "id": 13,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "110000",
+      "maintenanceMargin": "0.0357",
+      "initialMargin": "0.0714",
+      "isLowestRisk": 0,
+      "maxLeverage": "14.00",
+      "mmDeduction": "1069"
+     },
+     {
+      "id": 14,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "120000",
+      "maintenanceMargin": "0.0385",
+      "initialMargin": "0.0769",
+      "isLowestRisk": 0,
+      "maxLeverage": "13.00",
+      "mmDeduction": "1377"
+     },
+     {
+      "id": 15,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "130000",
+      "maintenanceMargin": "0.0417",
+      "initialMargin": "0.0833",
+      "isLowestRisk": 0,
+      "maxLeverage": "12.00",
+      "mmDeduction": "1761"
+     },
+     {
+      "id": 16,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "140000",
+      "maintenanceMargin": "0.0455",
+      "initialMargin": "0.0909",
+      "isLowestRisk": 0,
+      "maxLeverage": "11.00",
+      "mmDeduction": "2255"
+     },
+     {
+      "id": 17,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "150000",
+      "maintenanceMargin": "0.05",
+      "initialMargin": "0.1",
+      "isLowestRisk": 0,
+      "maxLeverage": "10.00",
+      "mmDeduction": "2885"
+     },
+     {
+      "id": 18,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "160000",
+      "maintenanceMargin": "0.0556",
+      "initialMargin": "0.1111",
+      "isLowestRisk": 0,
+      "maxLeverage": "9.00",
+      "mmDeduction": "3725"
+     },
+     {
+      "id": 19,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "170000",
+      "maintenanceMargin": "0.0625",
+      "initialMargin": "0.125",
+      "isLowestRisk": 0,
+      "maxLeverage": "8.00",
+      "mmDeduction": "4829"
+     },
+     {
+      "id": 20,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "180000",
+      "maintenanceMargin": "0.0714",
+      "initialMargin": "0.1429",
+      "isLowestRisk": 0,
+      "maxLeverage": "7.00",
+      "mmDeduction": "6342"
+     },
+     {
+      "id": 21,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "200000",
+      "maintenanceMargin": "0.0833",
+      "initialMargin": "0.1667",
+      "isLowestRisk": 0,
+      "maxLeverage": "6.00",
+      "mmDeduction": "8484"
+     },
+     {
+      "id": 22,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "250000",
+      "maintenanceMargin": "0.1",
+      "initialMargin": "0.2",
+      "isLowestRisk": 0,
+      "maxLeverage": "5.00",
+      "mmDeduction": "11824"
+     },
+     {
+      "id": 23,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "300000",
+      "maintenanceMargin": "0.1111",
+      "initialMargin": "0.2222",
+      "isLowestRisk": 0,
+      "maxLeverage": "4.50",
+      "mmDeduction": "14599"
+     },
+     {
+      "id": 24,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "350000",
+      "maintenanceMargin": "0.125",
+      "initialMargin": "0.25",
+      "isLowestRisk": 0,
+      "maxLeverage": "4.00",
+      "mmDeduction": "18769"
+     },
+     {
+      "id": 25,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "400000",
+      "maintenanceMargin": "0.1429",
+      "initialMargin": "0.2857",
+      "isLowestRisk": 0,
+      "maxLeverage": "3.50",
+      "mmDeduction": "25034"
+     },
+     {
+      "id": 26,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "500000",
+      "maintenanceMargin": "0.1667",
+      "initialMargin": "0.3333",
+      "isLowestRisk": 0,
+      "maxLeverage": "3.00",
+      "mmDeduction": "34554"
+     },
+     {
+      "id": 27,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "750000",
+      "maintenanceMargin": "0.2",
+      "initialMargin": "0.4",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.50",
+      "mmDeduction": "51204"
+     },
+     {
+      "id": 28,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "1250000",
+      "maintenanceMargin": "0.25",
+      "initialMargin": "0.5",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.00",
+      "mmDeduction": "88704"
+     },
+     {
+      "id": 29,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "2500000",
+      "maintenanceMargin": "0.3333",
+      "initialMargin": "0.6667",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.50",
+      "mmDeduction": "192829"
+     },
+     {
+      "id": 30,
+      "symbol": "0GUSDT",
+      "riskLimitValue": "5000000",
+      "maintenanceMargin": "0.5",
+      "initialMargin": "1",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.00",
+      "mmDeduction": "609579"
+     }
+    ],
+    "nextPageCursor": ""
+   }
+  },
+  {
+   "retCode": 0,
+   "retMsg": "OK",
+   "result": {
+    "category": "linear",
+    "list": [
+     {
+      "id": 1,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "5000",
+      "maintenanceMargin": "0.02",
+      "initialMargin": "0.04",
+      "isLowestRisk": 1,
+      "maxLeverage": "25.00",
+      "mmDeduction": ""
+     },
+     {
+      "id": 2,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "25000",
+      "maintenanceMargin": "0.025",
+      "initialMargin": "0.05",
+      "isLowestRisk": 0,
+      "maxLeverage": "20.00",
+      "mmDeduction": "25"
+     },
+     {
+      "id": 3,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "50000",
+      "maintenanceMargin": "0.03",
+      "initialMargin": "0.06",
+      "isLowestRisk": 0,
+      "maxLeverage": "16.67",
+      "mmDeduction": "150"
+     },
+     {
+      "id": 4,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "75000",
+      "maintenanceMargin": "0.035",
+      "initialMargin": "0.07",
+      "isLowestRisk": 0,
+      "maxLeverage": "14.29",
+      "mmDeduction": "400"
+     },
+     {
+      "id": 5,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "100000",
+      "maintenanceMargin": "0.04",
+      "initialMargin": "0.08",
+      "isLowestRisk": 0,
+      "maxLeverage": "12.50",
+      "mmDeduction": "775"
+     },
+     {
+      "id": 6,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "125000",
+      "maintenanceMargin": "0.045",
+      "initialMargin": "0.09",
+      "isLowestRisk": 0,
+      "maxLeverage": "11.12",
+      "mmDeduction": "1275"
+     },
+     {
+      "id": 7,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "150000",
+      "maintenanceMargin": "0.05",
+      "initialMargin": "0.1",
+      "isLowestRisk": 0,
+      "maxLeverage": "10.00",
+      "mmDeduction": "1900"
+     },
+     {
+      "id": 8,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "175000",
+      "maintenanceMargin": "0.055",
+      "initialMargin": "0.11",
+      "isLowestRisk": 0,
+      "maxLeverage": "9.10",
+      "mmDeduction": "2650"
+     },
+     {
+      "id": 9,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "200000",
+      "maintenanceMargin": "0.06",
+      "initialMargin": "0.12",
+      "isLowestRisk": 0,
+      "maxLeverage": "8.34",
+      "mmDeduction": "3525"
+     },
+     {
+      "id": 10,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "225000",
+      "maintenanceMargin": "0.065",
+      "initialMargin": "0.13",
+      "isLowestRisk": 0,
+      "maxLeverage": "7.70",
+      "mmDeduction": "4525"
+     },
+     {
+      "id": 11,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "250000",
+      "maintenanceMargin": "0.07",
+      "initialMargin": "0.14",
+      "isLowestRisk": 0,
+      "maxLeverage": "7.15",
+      "mmDeduction": "5650"
+     },
+     {
+      "id": 12,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "275000",
+      "maintenanceMargin": "0.075",
+      "initialMargin": "0.15",
+      "isLowestRisk": 0,
+      "maxLeverage": "6.67",
+      "mmDeduction": "6900"
+     },
+     {
+      "id": 13,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "300000",
+      "maintenanceMargin": "0.08",
+      "initialMargin": "0.16",
+      "isLowestRisk": 0,
+      "maxLeverage": "6.25",
+      "mmDeduction": "8275"
+     },
+     {
+      "id": 14,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "325000",
+      "maintenanceMargin": "0.085",
+      "initialMargin": "0.17",
+      "isLowestRisk": 0,
+      "maxLeverage": "5.89",
+      "mmDeduction": "9775"
+     },
+     {
+      "id": 15,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "350000",
+      "maintenanceMargin": "0.09",
+      "initialMargin": "0.18",
+      "isLowestRisk": 0,
+      "maxLeverage": "5.56",
+      "mmDeduction": "11400"
+     },
+     {
+      "id": 16,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "800000",
+      "maintenanceMargin": "0.11",
+      "initialMargin": "0.22",
+      "isLowestRisk": 0,
+      "maxLeverage": "4.55",
+      "mmDeduction": "18400"
+     },
+     {
+      "id": 17,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "900000",
+      "maintenanceMargin": "0.13",
+      "initialMargin": "0.26",
+      "isLowestRisk": 0,
+      "maxLeverage": "3.85",
+      "mmDeduction": "34400"
+     },
+     {
+      "id": 18,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1000000",
+      "maintenanceMargin": "0.15",
+      "initialMargin": "0.3",
+      "isLowestRisk": 0,
+      "maxLeverage": "3.34",
+      "mmDeduction": "52400"
+     },
+     {
+      "id": 19,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1100000",
+      "maintenanceMargin": "0.17",
+      "initialMargin": "0.34",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.95",
+      "mmDeduction": "72400"
+     },
+     {
+      "id": 20,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1200000",
+      "maintenanceMargin": "0.19",
+      "initialMargin": "0.38",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.64",
+      "mmDeduction": "94400"
+     },
+     {
+      "id": 21,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1300000",
+      "maintenanceMargin": "0.21",
+      "initialMargin": "0.42",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.39",
+      "mmDeduction": "118400"
+     },
+     {
+      "id": 22,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1400000",
+      "maintenanceMargin": "0.23",
+      "initialMargin": "0.46",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.18",
+      "mmDeduction": "144400"
+     },
+     {
+      "id": 23,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1500000",
+      "maintenanceMargin": "0.25",
+      "initialMargin": "0.5",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.00",
+      "mmDeduction": "172400"
+     },
+     {
+      "id": 24,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1600000",
+      "maintenanceMargin": "0.27",
+      "initialMargin": "0.54",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.86",
+      "mmDeduction": "202400"
+     },
+     {
+      "id": 25,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1700000",
+      "maintenanceMargin": "0.29",
+      "initialMargin": "0.58",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.73",
+      "mmDeduction": "234400"
+     },
+     {
+      "id": 26,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1800000",
+      "maintenanceMargin": "0.31",
+      "initialMargin": "0.62",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.62",
+      "mmDeduction": "268400"
+     },
+     {
+      "id": 27,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "1900000",
+      "maintenanceMargin": "0.33",
+      "initialMargin": "0.66",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.52",
+      "mmDeduction": "304400"
+     },
+     {
+      "id": 28,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "2000000",
+      "maintenanceMargin": "0.35",
+      "initialMargin": "0.7",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.43",
+      "mmDeduction": "342400"
+     },
+     {
+      "id": 29,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "2100000",
+      "maintenanceMargin": "0.45",
+      "initialMargin": "0.9",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.12",
+      "mmDeduction": "542400"
+     },
+     {
+      "id": 30,
+      "symbol": "BEAMUSDT",
+      "riskLimitValue": "2500000",
+      "maintenanceMargin": "0.6",
+      "initialMargin": "1",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.00",
+      "mmDeduction": "857400"
+     }
+    ],
+    "nextPageCursor": ""
+   }
+  },
+  {
+   "retCode": 0,
+   "retMsg": "OK",
+   "result": {
+    "category": "linear",
+    "list": [
+     {
+      "id": 1,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "5000",
+      "maintenanceMargin": "0.0067",
+      "initialMargin": "0.0133",
+      "isLowestRisk": 1,
+      "maxLeverage": "75.00",
+      "mmDeduction": ""
+     },
+     {
+      "id": 2,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "10000",
+      "maintenanceMargin": "0.01",
+      "initialMargin": "0.02",
+      "isLowestRisk": 0,
+      "maxLeverage": "50.00",
+      "mmDeduction": "16.5"
+     },
+     {
+      "id": 3,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "20000",
+      "maintenanceMargin": "0.0125",
+      "initialMargin": "0.025",
+      "isLowestRisk": 0,
+      "maxLeverage": "40.00",
+      "mmDeduction": "41.5"
+     },
+     {
+      "id": 4,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "250000",
+      "maintenanceMargin": "0.02",
+      "initialMargin": "0.04",
+      "isLowestRisk": 0,
+      "maxLeverage": "25.00",
+      "mmDeduction": "191.5"
+     },
+     {
+      "id": 5,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "750000",
+      "maintenanceMargin": "0.025",
+      "initialMargin": "0.05",
+      "isLowestRisk": 0,
+      "maxLeverage": "20.00",
+      "mmDeduction": "1441.5"
+     },
+     {
+      "id": 6,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "1200000",
+      "maintenanceMargin": "0.05",
+      "initialMargin": "0.1",
+      "isLowestRisk": 0,
+      "maxLeverage": "10.00",
+      "mmDeduction": "20191.5"
+     },
+     {
+      "id": 7,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "2000000",
+      "maintenanceMargin": "0.1",
+      "initialMargin": "0.2",
+      "isLowestRisk": 0,
+      "maxLeverage": "5.00",
+      "mmDeduction": "80191.5"
+     },
+     {
+      "id": 8,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "5000000",
+      "maintenanceMargin": "0.125",
+      "initialMargin": "0.25",
+      "isLowestRisk": 0,
+      "maxLeverage": "4.00",
+      "mmDeduction": "130191.5"
+     },
+     {
+      "id": 9,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "8000000",
+      "maintenanceMargin": "0.25",
+      "initialMargin": "0.5",
+      "isLowestRisk": 0,
+      "maxLeverage": "2.00",
+      "mmDeduction": "755191.5"
+     },
+     {
+      "id": 10,
+      "symbol": "1000BONKPERP",
+      "riskLimitValue": "10000000",
+      "maintenanceMargin": "0.5",
+      "initialMargin": "1",
+      "isLowestRisk": 0,
+      "maxLeverage": "1.00",
+      "mmDeduction": "2755191.5"
+     },
+     {
+      "id": 1,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "375000",
+      "maintenanceMargin": "0.015",
+      "initialMargin": "0.02",
+      "isLowestRisk": 1,
+      "maxLeverage": "50.00",
+      "mmDeduction": ""
+     },
+     {
+      "id": 2,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "500000",
+      "maintenanceMargin": "0.02",
+      "initialMargin": "0.025",
+      "isLowestRisk": 0,
+      "maxLeverage": "40.00",
+      "mmDeduction": "1875"
+     },
+     {
+      "id": 3,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "625000",
+      "maintenanceMargin": "0.025",
+      "initialMargin": "0.03",
+      "isLowestRisk": 0,
+      "maxLeverage": "33.33",
+      "mmDeduction": "4375"
+     },
+     {
+      "id": 4,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "750000",
+      "maintenanceMargin": "0.03",
+      "initialMargin": "0.035",
+      "isLowestRisk": 0,
+      "maxLeverage": "28.57",
+      "mmDeduction": "7500"
+     },
+     {
+      "id": 5,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "875000",
+      "maintenanceMargin": "0.035",
+      "initialMargin": "0.04",
+      "isLowestRisk": 0,
+      "maxLeverage": "25.00",
+      "mmDeduction": "11250"
+     },
+     {
+      "id": 6,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1000000",
+      "maintenanceMargin": "0.04",
+      "initialMargin": "0.045",
+      "isLowestRisk": 0,
+      "maxLeverage": "22.22",
+      "mmDeduction": "15625"
+     },
+     {
+      "id": 7,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1125000",
+      "maintenanceMargin": "0.045",
+      "initialMargin": "0.05",
+      "isLowestRisk": 0,
+      "maxLeverage": "20.00",
+      "mmDeduction": "20625"
+     },
+     {
+      "id": 8,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1250000",
+      "maintenanceMargin": "0.05",
+      "initialMargin": "0.055",
+      "isLowestRisk": 0,
+      "maxLeverage": "18.18",
+      "mmDeduction": "26250"
+     },
+     {
+      "id": 9,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1375000",
+      "maintenanceMargin": "0.055",
+      "initialMargin": "0.06",
+      "isLowestRisk": 0,
+      "maxLeverage": "16.66",
+      "mmDeduction": "32500"
+     },
+     {
+      "id": 10,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1500000",
+      "maintenanceMargin": "0.06",
+      "initialMargin": "0.065",
+      "isLowestRisk": 0,
+      "maxLeverage": "15.38",
+      "mmDeduction": "39375"
+     },
+     {
+      "id": 11,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1625000",
+      "maintenanceMargin": "0.065",
+      "initialMargin": "0.07",
+      "isLowestRisk": 0,
+      "maxLeverage": "14.28",
+      "mmDeduction": "46875"
+     },
+     {
+      "id": 12,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1750000",
+      "maintenanceMargin": "0.07",
+      "initialMargin": "0.075",
+      "isLowestRisk": 0,
+      "maxLeverage": "13.33",
+      "mmDeduction": "55000"
+     },
+     {
+      "id": 13,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "1875000",
+      "maintenanceMargin": "0.075",
+      "initialMargin": "0.08",
+      "isLowestRisk": 0,
+      "maxLeverage": "12.50",
+      "mmDeduction": "63750"
+     },
+     {
+      "id": 14,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2000000",
+      "maintenanceMargin": "0.08",
+      "initialMargin": "0.085",
+      "isLowestRisk": 0,
+      "maxLeverage": "11.76",
+      "mmDeduction": "73125"
+     },
+     {
+      "id": 15,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2125000",
+      "maintenanceMargin": "0.085",
+      "initialMargin": "0.09",
+      "isLowestRisk": 0,
+      "maxLeverage": "11.11",
+      "mmDeduction": "83125"
+     },
+     {
+      "id": 16,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2250000",
+      "maintenanceMargin": "0.09",
+      "initialMargin": "0.095",
+      "isLowestRisk": 0,
+      "maxLeverage": "10.52",
+      "mmDeduction": "93750"
+     },
+     {
+      "id": 17,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2375000",
+      "maintenanceMargin": "0.095",
+      "initialMargin": "0.1",
+      "isLowestRisk": 0,
+      "maxLeverage": "10.00",
+      "mmDeduction": "105000"
+     },
+     {
+      "id": 18,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2500000",
+      "maintenanceMargin": "0.1",
+      "initialMargin": "0.105",
+      "isLowestRisk": 0,
+      "maxLeverage": "9.52",
+      "mmDeduction": "116875"
+     },
+     {
+      "id": 19,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2625000",
+      "maintenanceMargin": "0.105",
+      "initialMargin": "0.11",
+      "isLowestRisk": 0,
+      "maxLeverage": "9.09",
+      "mmDeduction": "129375"
+     },
+     {
+      "id": 20,
+      "symbol": "BTCUSDT-01JAN27",
+      "riskLimitValue": "2750000",
+      "maintenanceMargin": "0.11",
+      "initialMargin": "0.115",
+      "isLowestRisk": 0,
+      "maxLeverage": "8.69",
+      "mmDeduction": "142500"
+     }
+    ],
+    "nextPageCursor": ""
+   }
+  }
+ ]
+}

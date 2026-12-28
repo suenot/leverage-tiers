@@ -1,0 +1,89 @@
+{
+ "exchange": "bitget",
+ "lists": [
+  {
+   "code": "00000",
+   "msg": "success",
+   "data": [
+    {
+     "symbol": "BEAMUSDT",
+     "baseCoin": "BEAM",
+     "quoteCoin": "USDT",
+     "symbolType": "perpetual",
+     "symbolStatus": "normal",
+     "minLever": "1",
+     "maxLever": "20",
+     "supportMarginCoins": [
+      "USDT"
+     ],
+     "deliveryTime": ""
+    }
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "code": "00000",
+   "msg": "success",
+   "requestTime": 1798416305280,
+   "data": [
+    {
+     "symbol": "BEAMUSDT",
+     "level": "1",
+     "startUnit": "0",
+     "endUnit": "5000",
+     "leverage": "20",
+     "keepMarginRate": "0.0250"
+    },
+    {
+     "symbol": "BEAMUSDT",
+     "level": "2",
+     "startUnit": "5000",
+     "endUnit": "10000",
+     "leverage": "15",
+     "keepMarginRate": "0.0400"
+    },
+    {
+     "symbol": "BEAMUSDT",
+     "level": "3",
+     "startUnit": "10000",
+     "endUnit": "50000",
+     "leverage": "10",
+     "keepMarginRate": "0.0500"
+    },
+    {
+     "symbol": "BEAMUSDT",
+     "level": "4",
+     "startUnit": "50000",
+     "endUnit": "100000",
+     "leverage": "5",
+     "keepMarginRate": "0.1200"
+    },
+    {
+     "symbol": "BEAMUSDT",
+     "level": "5",
+     "startUnit": "100000",
+     "endUnit": "300000",
+     "leverage": "4",
+     "keepMarginRate": "0.1500"
+    },
+    {
+     "symbol": "BEAMUSDT",
+     "level": "6",
+     "startUnit": "300000",
+     "endUnit": "1000000",
+     "leverage": "2",
+     "keepMarginRate": "0.3000"
+    },
+    {
+     "symbol": "BEAMUSDT",
+     "level": "7",
+     "startUnit": "1000000",
+     "endUnit": "3000000",
+     "leverage": "1",
+     "keepMarginRate": "0.6000"
+    }
+   ]
+  }
+ ]
+}

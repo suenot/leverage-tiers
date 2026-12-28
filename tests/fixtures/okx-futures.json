@@ -1,0 +1,114 @@
+{
+ "exchange": "okx",
+ "lists": [
+  {
+   "code": "0",
+   "data": [
+    {
+     "instId": "BTC-USD-270129",
+     "instType": "FUTURES",
+     "instFamily": "BTC-USD",
+     "settleCcy": "BTC",
+     "ctType": "inverse",
+     "ctVal": "100",
+     "ctMult": "1",
+     "ctValCcy": "USD",
+     "lever": "20",
+     "state": "live",
+     "expTime": "1801209600000"
+    }
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "code": "0",
+   "data": [
+    {
+     "baseMaxLoan": "",
+     "imr": "0.05",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "20",
+     "maxSz": "12000",
+     "minSz": "0",
+     "mmr": "0.0065",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "1",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.0666",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "15",
+     "maxSz": "15000",
+     "minSz": "12000.1",
+     "mmr": "0.01",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "2",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.08",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "12.5",
+     "maxSz": "24000",
+     "minSz": "15000.1",
+     "mmr": "0.015",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "3",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.085",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "11.76",
+     "maxSz": "36000",
+     "minSz": "24000.1",
+     "mmr": "0.02",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "4",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.09",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "11.11",
+     "maxSz": "48000",
+     "minSz": "36000.1",
+     "mmr": "0.025",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "5",
+     "uly": "BTC-USD"
+    },
+    {
+     "baseMaxLoan": "",
+     "imr": "0.095",
+     "instFamily": "BTC-USD",
+     "instId": "",
+     "maxLever": "10.52",
+     "maxSz": "60000",
+     "minSz": "48000.1",
+     "mmr": "0.03",
+     "optMgnFactor": "0",
+     "quoteMaxLoan": "",
+     "tier": "6",
+     "uly": "BTC-USD"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+[workspace]
+members = ["wasm"]
+
+[package]
+name = "leverage-tiers"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT"
+description = "Maximum leverage by position size: tiers of eight crypto exchanges in one form"
+repository = "https://github.com/suenot/leverage-tiers"
+keywords = ["crypto", "leverage", "futures", "trading", "exchange"]
+categories = ["finance", "parser-implementations"]
+include = ["src/**", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

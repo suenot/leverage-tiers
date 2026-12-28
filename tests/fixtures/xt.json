@@ -1,0 +1,467 @@
+{
+ "exchange": "xt",
+ "lists": [
+  {
+   "returnCode": 0,
+   "msgInfo": "success",
+   "result": [
+    {
+     "symbol": "btc_usdt",
+     "leverageBrackets": [
+      {
+       "symbol": "btc_usdt",
+       "bracket": 1,
+       "maxNominalValue": "300000",
+       "maintMarginRate": "0.004",
+       "startMarginRate": "0.0066",
+       "maxStartMarginRate": null,
+       "maxLeverage": "150",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 2,
+       "maxNominalValue": "1000000",
+       "maintMarginRate": "0.0042",
+       "startMarginRate": "0.008",
+       "maxStartMarginRate": null,
+       "maxLeverage": "125",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 3,
+       "maxNominalValue": "2000000",
+       "maintMarginRate": "0.005",
+       "startMarginRate": "0.01",
+       "maxStartMarginRate": null,
+       "maxLeverage": "100",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 4,
+       "maxNominalValue": "5000000",
+       "maintMarginRate": "0.0067",
+       "startMarginRate": "0.013",
+       "maxStartMarginRate": null,
+       "maxLeverage": "75",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 5,
+       "maxNominalValue": "10000000",
+       "maintMarginRate": "0.01",
+       "startMarginRate": "0.02",
+       "maxStartMarginRate": null,
+       "maxLeverage": "50",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 6,
+       "maxNominalValue": "80000000",
+       "maintMarginRate": "0.02",
+       "startMarginRate": "0.04",
+       "maxStartMarginRate": null,
+       "maxLeverage": "25",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 7,
+       "maxNominalValue": "100000000",
+       "maintMarginRate": "0.025",
+       "startMarginRate": "0.05",
+       "maxStartMarginRate": null,
+       "maxLeverage": "20",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 8,
+       "maxNominalValue": "150000000",
+       "maintMarginRate": "0.05",
+       "startMarginRate": "0.1",
+       "maxStartMarginRate": null,
+       "maxLeverage": "10",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 9,
+       "maxNominalValue": "200000000",
+       "maintMarginRate": "0.0625",
+       "startMarginRate": "0.125",
+       "maxStartMarginRate": null,
+       "maxLeverage": "8",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 10,
+       "maxNominalValue": "300000000",
+       "maintMarginRate": "0.1",
+       "startMarginRate": "0.2",
+       "maxStartMarginRate": null,
+       "maxLeverage": "5",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 11,
+       "maxNominalValue": "450000000",
+       "maintMarginRate": "0.125",
+       "startMarginRate": "0.25",
+       "maxStartMarginRate": null,
+       "maxLeverage": "4",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 12,
+       "maxNominalValue": "600000000",
+       "maintMarginRate": "0.15",
+       "startMarginRate": "0.3",
+       "maxStartMarginRate": null,
+       "maxLeverage": "3",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 13,
+       "maxNominalValue": "800000000",
+       "maintMarginRate": "0.25",
+       "startMarginRate": "0.5",
+       "maxStartMarginRate": null,
+       "maxLeverage": "2",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "btc_usdt",
+       "bracket": 14,
+       "maxNominalValue": "1000000000",
+       "maintMarginRate": "0.5",
+       "startMarginRate": "1",
+       "maxStartMarginRate": null,
+       "maxLeverage": "1",
+       "minLeverage": "1"
+      }
+     ]
+    },
+    {
+     "symbol": "hemi_usdt",
+     "leverageBrackets": [
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 1,
+       "maxNominalValue": "10000",
+       "maintMarginRate": "0.01",
+       "startMarginRate": "0.02",
+       "maxStartMarginRate": null,
+       "maxLeverage": "50",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 2,
+       "maxNominalValue": "15000",
+       "maintMarginRate": "0.011",
+       "startMarginRate": "0.022",
+       "maxStartMarginRate": null,
+       "maxLeverage": "45",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 3,
+       "maxNominalValue": "20000",
+       "maintMarginRate": "0.0125",
+       "startMarginRate": "0.025",
+       "maxStartMarginRate": null,
+       "maxLeverage": "40",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 4,
+       "maxNominalValue": "30000",
+       "maintMarginRate": "0.0143",
+       "startMarginRate": "0.0286",
+       "maxStartMarginRate": null,
+       "maxLeverage": "35",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 5,
+       "maxNominalValue": "40000",
+       "maintMarginRate": "0.0166",
+       "startMarginRate": "0.033",
+       "maxStartMarginRate": null,
+       "maxLeverage": "30",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 6,
+       "maxNominalValue": "50000",
+       "maintMarginRate": "0.02",
+       "startMarginRate": "0.04",
+       "maxStartMarginRate": null,
+       "maxLeverage": "25",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 7,
+       "maxNominalValue": "60000",
+       "maintMarginRate": "0.025",
+       "startMarginRate": "0.05",
+       "maxStartMarginRate": null,
+       "maxLeverage": "20",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 8,
+       "maxNominalValue": "70000",
+       "maintMarginRate": "0.033",
+       "startMarginRate": "0.066",
+       "maxStartMarginRate": null,
+       "maxLeverage": "15",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 9,
+       "maxNominalValue": "30000",
+       "maintMarginRate": "0.07",
+       "startMarginRate": "0.07",
+       "maxStartMarginRate": null,
+       "maxLeverage": "14",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 10,
+       "maxNominalValue": "90000",
+       "maintMarginRate": "0.0385",
+       "startMarginRate": "0.077",
+       "maxStartMarginRate": null,
+       "maxLeverage": "13",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 11,
+       "maxNominalValue": "100000",
+       "maintMarginRate": "0.0416",
+       "startMarginRate": "0.083",
+       "maxStartMarginRate": null,
+       "maxLeverage": "12",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 12,
+       "maxNominalValue": "150000",
+       "maintMarginRate": "0.0455",
+       "startMarginRate": "0.091",
+       "maxStartMarginRate": null,
+       "maxLeverage": "11",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 13,
+       "maxNominalValue": "200000",
+       "maintMarginRate": "0.05",
+       "startMarginRate": "0.1",
+       "maxStartMarginRate": null,
+       "maxLeverage": "10",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 14,
+       "maxNominalValue": "300000",
+       "maintMarginRate": "0.055",
+       "startMarginRate": "0.11",
+       "maxStartMarginRate": null,
+       "maxLeverage": "9",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 15,
+       "maxNominalValue": "500000",
+       "maintMarginRate": "0.0625",
+       "startMarginRate": "0.125",
+       "maxStartMarginRate": null,
+       "maxLeverage": "8",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 16,
+       "maxNominalValue": "600000",
+       "maintMarginRate": "0.0714",
+       "startMarginRate": "0.143",
+       "maxStartMarginRate": null,
+       "maxLeverage": "7",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 17,
+       "maxNominalValue": "700000",
+       "maintMarginRate": "0.083",
+       "startMarginRate": "0.166",
+       "maxStartMarginRate": null,
+       "maxLeverage": "6",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 18,
+       "maxNominalValue": "800000",
+       "maintMarginRate": "0.1",
+       "startMarginRate": "0.2",
+       "maxStartMarginRate": null,
+       "maxLeverage": "5",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 19,
+       "maxNominalValue": "1000000",
+       "maintMarginRate": "0.125",
+       "startMarginRate": "0.25",
+       "maxStartMarginRate": null,
+       "maxLeverage": "4",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 20,
+       "maxNominalValue": "1200000",
+       "maintMarginRate": "0.166",
+       "startMarginRate": "0.33",
+       "maxStartMarginRate": null,
+       "maxLeverage": "3",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 21,
+       "maxNominalValue": "1500000",
+       "maintMarginRate": "0.25",
+       "startMarginRate": "0.5",
+       "maxStartMarginRate": null,
+       "maxLeverage": "2",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "hemi_usdt",
+       "bracket": 22,
+       "maxNominalValue": "2000000",
+       "maintMarginRate": "0.5",
+       "startMarginRate": "1",
+       "maxStartMarginRate": null,
+       "maxLeverage": "1",
+       "minLeverage": "1"
+      }
+     ]
+    },
+    {
+     "symbol": "ltc_usdt_230331",
+     "leverageBrackets": [
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 1,
+       "maxNominalValue": "200000",
+       "maintMarginRate": "0.025",
+       "startMarginRate": "0.05",
+       "maxStartMarginRate": null,
+       "maxLeverage": "20",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 2,
+       "maxNominalValue": "500000",
+       "maintMarginRate": "0.025",
+       "startMarginRate": "0.05",
+       "maxStartMarginRate": null,
+       "maxLeverage": "10",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 3,
+       "maxNominalValue": "1000000",
+       "maintMarginRate": "0.07",
+       "startMarginRate": "0.14",
+       "maxStartMarginRate": null,
+       "maxLeverage": "7",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 4,
+       "maxNominalValue": "2000000",
+       "maintMarginRate": "0.1",
+       "startMarginRate": "0.2",
+       "maxStartMarginRate": null,
+       "maxLeverage": "5",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 5,
+       "maxNominalValue": "4000000",
+       "maintMarginRate": "0.125",
+       "startMarginRate": "0.25",
+       "maxStartMarginRate": null,
+       "maxLeverage": "4",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 6,
+       "maxNominalValue": "6000000",
+       "maintMarginRate": "0.15",
+       "startMarginRate": "0.3",
+       "maxStartMarginRate": null,
+       "maxLeverage": "3",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 7,
+       "maxNominalValue": "10000000",
+       "maintMarginRate": "0.25",
+       "startMarginRate": "0.5",
+       "maxStartMarginRate": null,
+       "maxLeverage": "2",
+       "minLeverage": "1"
+      },
+      {
+       "symbol": "ltc_usdt_230331",
+       "bracket": 8,
+       "maxNominalValue": "20000000",
+       "maintMarginRate": "0.5",
+       "startMarginRate": "1",
+       "maxStartMarginRate": null,
+       "maxLeverage": "1",
+       "minLeverage": "1"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tiers": []
+}
